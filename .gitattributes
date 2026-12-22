@@ -1,0 +1,7 @@
+* text=auto
+*.fis text
+*.m text linguist-language=MATLAB
+*.mat binary
+*.slx binary
+*.pdf binary
+*.png binary
